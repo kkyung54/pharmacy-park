@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>경단약사를 위한 패스트트랙 | 약국 실무 · 개국 1:1 컨설팅</title>
+<meta name="description" content="약국 경력이 없는 4년제 약사, 장롱면허 복귀 약사, 병원·제약·공직 출신 약사를 위한 1:1 약국 실무 실습과 개국 컨설팅. 취업하지 않고 정당한 비용을 내고, 눈치 보지 않고 질문하며 가장 빠르게 배웁니다. 25년 경력 박정경 약사가 실제 운영 중인 수원 호매실 약국에서 직접 안내합니다.">
+<meta name="theme-color" content="#14453D">
+<style>
+  :root{
+    --ink:#14453D;
+    --ink-deep:#1B4332;
+    --ink-soft:#2C6156;
+    --ivory:#FAF8F5;
+    --ivory-warm:#F3EFE7;
+    --card:#FFFFFF;
+    --text:#1F2E2A;
+    --muted:#5F6F6A;
+    --line:rgba(20,69,61,.13);
+    --line-soft:rgba(20,69,61,.08);
+    --brass:#B98A54;
+    --sage:#8FAF9F;
+    --radius:20px;
+    --shadow:0 1px 2px rgba(20,69,61,.04), 0 10px 30px -18px rgba(20,69,61,.28);
+    --maxw:1120px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic","Segoe UI",sans-serif;
+    line-height:1.72;
+    font-size:16px;
+    letter-spacing:-0.01em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,p,ul,ol,figure{margin:0;padding:0}
+  ul,ol{list-style:none}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit}
+  svg{display:block}
+  :focus-visible{outline:2px solid var(--ink-soft);outline-offset:3px;border-radius:6px}
+
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .section{padding:64px 0}
+  section[id],div[id]{scroll-margin-top:76px}
+  .section--warm{background:var(--ivory-warm)}
+  @media (min-width:880px){
+    .section{padding:104px 0}
+    .wrap{padding:0 32px}
+  }
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,248,245,.88);
+    backdrop-filter:saturate(1.4) blur(10px);
+    -webkit-backdrop-filter:saturate(1.4) blur(10px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+  .brand{display:flex;align-items:center;gap:10px;min-width:0}
+  .brand-mark{flex:none;width:32px;height:32px;border-radius:9px;background:var(--ink);display:grid;place-items:center}
+  .brand-text{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+  .brand-text b{font-size:14.5px;font-weight:800;letter-spacing:-0.02em;color:var(--ink)}
+  .brand-text span{font-size:11.5px;color:var(--muted);letter-spacing:0}
+  .header-cta{
+    flex:none;display:inline-flex;align-items:center;gap:6px;
+    padding:10px 14px;border-radius:10px;background:var(--ink);color:#fff;
+    font-size:13.5px;font-weight:700;border:0;cursor:pointer;
+    transition:background .18s ease;
+  }
+  .header-cta:hover{background:var(--ink-deep)}
+  @media (max-width:420px){
+    .brand-text span{display:none}
+  }
+
+  /* buttons */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:15px 24px;border-radius:12px;border:1px solid transparent;
+    font-size:15.5px;font-weight:700;letter-spacing:-0.02em;
+    cursor:pointer;min-height:54px;text-align:center;
+    transition:transform .16s ease, background .18s ease, border-color .18s ease, color .18s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn--primary{background:var(--ink);color:#fff}
+  .btn--primary:hover{background:var(--ink-deep)}
+  .btn--light{background:var(--ivory);color:var(--ink)}
+  .btn--light:hover{background:#fff}
+  .btn--outline{background:transparent;color:var(--ink);border-color:rgba(20,69,61,.24)}
+  .btn--outline:hover{border-color:rgba(20,69,61,.45);background:rgba(20,69,61,.04)}
+  .btn--ghost-light{background:transparent;color:#F1EDE4;border-color:rgba(241,237,228,.28)}
+  .btn--ghost-light:hover{border-color:rgba(241,237,228,.6);background:rgba(255,255,255,.06)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:10px}
+  .btn-row .btn{flex:1 1 190px}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;color:#F2EEE5;
+    background:
+      radial-gradient(120% 95% at 88% -10%, #266957 0%, rgba(38,105,87,0) 58%),
+      linear-gradient(165deg, #14453D 0%, #1B4332 62%, #16392C 100%);
+    border-radius:0 0 30px 30px;
+    padding:52px 0 56px;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
+    background-size:64px 64px;
+    -webkit-mask-image:radial-gradient(75% 65% at 72% 12%, #000 0%, transparent 78%);
+    mask-image:radial-gradient(75% 65% at 72% 12%, #000 0%, transparent 78%);
+  }
+  .hero::after{
+    content:"";position:absolute;width:520px;height:520px;right:-180px;bottom:-300px;
+    border-radius:50%;border:1px solid rgba(255,255,255,.12);pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:1}
+  .hero-grid{display:grid;gap:44px}
+  @media (min-width:960px){
+    .hero{padding:76px 0 84px;border-radius:0 0 40px 40px}
+    .hero-grid{grid-template-columns:1.12fr .88fr;gap:64px;align-items:center}
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;
+    font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--brass);
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:currentColor;opacity:.8}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:8px 15px;border-radius:999px;
+    background:rgba(185,138,84,.16);
+    border:1px solid rgba(214,186,146,.45);
+    color:#EBD8B2;
+    font-size:13px;font-weight:800;letter-spacing:-0.01em;
+  }
+  .hero-badge svg{width:14px;height:14px;flex:none}
+  @media (min-width:960px){.hero-badge{font-size:13.5px;padding:9px 17px}}
+  .hero h1{
+    margin-top:20px;
+    font-size:clamp(28px,6.4vw,50px);
+    line-height:1.28;
+    font-weight:800;
+    letter-spacing:-0.035em;
+    color:#FBF8F1;
+  }
+  .hero h1 .accent{
+    display:inline;
+    color:#E7D2AA;
+  }
+  .hero-lead{
+    margin-top:20px;max-width:38em;
+    font-size:16px;line-height:1.8;color:rgba(242,238,229,.82);
+  }
+  @media (min-width:960px){.hero-lead{font-size:17px}}
+  .hero-point{
+    margin-top:22px;max-width:34em;padding-left:15px;
+    border-left:2px solid rgba(185,138,84,.75);
+    font-size:14.5px;line-height:1.8;color:rgba(242,238,229,.78);
+  }
+  .hero-point b{color:#FBF8F1;font-weight:700}
+  @media (min-width:960px){.hero-point{font-size:15.5px}}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .chip{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:7px 12px;border-radius:999px;
+    border:1px solid rgba(242,238,229,.26);
+    font-size:13px;color:rgba(242,238,229,.92);
+    background:rgba(255,255,255,.045);
+  }
+  .chip svg{width:14px;height:14px;opacity:.75}
+  .hero .btn-row{margin-top:28px}
+  @media (min-width:520px){.hero .btn-row .btn{flex:0 1 auto;min-width:200px}}
+  .hero-note{
+    margin-top:20px;display:flex;flex-wrap:wrap;gap:6px 18px;
+    font-size:13px;color:rgba(242,238,229,.62);
+  }
+  .hero-note span{display:inline-flex;align-items:center;gap:6px}
+  .dot{width:4px;height:4px;border-radius:50%;background:var(--brass);opacity:.9}
+
+  .hero-card{
+    position:relative;
+    background:linear-gradient(175deg, rgba(255,255,255,.13), rgba(255,255,255,.05));
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:24px;
+    padding:26px 24px 24px;
+    backdrop-filter:blur(6px);
+    -webkit-backdrop-filter:blur(6px);
+  }
+  .hero-card-top{
+    display:flex;align-items:center;gap:8px;
+    font-size:10.5px;letter-spacing:.18em;font-weight:700;
+    color:rgba(242,238,229,.66);text-transform:uppercase;
+  }
+  .pulse{width:6px;height:6px;border-radius:50%;background:#9BD0B4;box-shadow:0 0 0 4px rgba(155,208,180,.16)}
+  .hero-num{
+    display:flex;align-items:baseline;gap:6px;margin-top:18px;
+    font-size:clamp(56px,14vw,76px);font-weight:800;line-height:1;
+    letter-spacing:-0.05em;color:#FBF8F1;
+  }
+  .hero-num small{font-size:19px;font-weight:700;letter-spacing:0;color:rgba(242,238,229,.7)}
+  .hero-card > p{margin-top:10px;font-size:14.5px;color:rgba(242,238,229,.76);line-height:1.65}
+  .hero-stats{
+    margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);
+    display:grid;gap:14px;
+  }
+  .hero-stats li{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:baseline}
+  .hero-stats b{font-size:15px;font-weight:800;color:#F5EFDF;letter-spacing:-0.02em}
+  .hero-stats span{font-size:13.5px;color:rgba(242,238,229,.72)}
+  .hero-card-foot{
+    margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);
+    font-size:12.5px;color:rgba(242,238,229,.6);
+    display:flex;align-items:center;gap:8px;
+  }
+
+  /* section head */
+  .head{max-width:44em}
+  .head h2{
+    margin-top:14px;
+    font-size:clamp(23px,3.6vw,34px);
+    line-height:1.34;font-weight:800;letter-spacing:-0.035em;color:var(--ink-deep);
+  }
+  .head p{margin-top:14px;font-size:15.5px;color:var(--muted);line-height:1.78}
+
+  /* why cards */
+  .cards-3{display:grid;gap:14px;margin-top:32px}
+  @media (min-width:900px){
+    .cards-3{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+  }
+  .why-card{
+    position:relative;
+    background:var(--card);
+    border:1px solid var(--line-soft);
+    border-radius:var(--radius);
+    padding:26px 22px 24px;
+    box-shadow:var(--shadow);
+    display:flex;flex-direction:column;
+  }
+  .why-card::before{
+    content:"";position:absolute;left:22px;right:22px;top:0;height:2px;
+    background:linear-gradient(90deg,rgba(185,138,84,.55),rgba(185,138,84,0));
+    border-radius:2px;
+  }
+  .icon-box{
+    width:44px;height:44px;border-radius:12px;flex:none;
+    display:grid;place-items:center;
+    background:rgba(20,69,61,.07);color:var(--ink);
+  }
+  .icon-box svg{width:22px;height:22px}
+  .why-card h3{margin-top:16px;font-size:17.5px;font-weight:800;letter-spacing:-0.03em;color:var(--ink-deep);line-height:1.45}
+  .why-card > p{margin-top:9px;font-size:14.5px;color:var(--muted);line-height:1.75}
+  .why-list{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);display:grid;gap:7px}
+  .why-list li{position:relative;padding-left:15px;font-size:13.5px;color:var(--ink-soft);font-weight:600}
+  .why-list li::before{
+    content:"";position:absolute;left:0;top:9px;
+    width:5px;height:5px;border-radius:50%;background:var(--brass);opacity:.7;
+  }
+
+  /* compare */
+  .vs-grid{display:grid;gap:14px;margin-top:32px}
+  @media (min-width:900px){.vs-grid{grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}}
+  .vs-card{
+    position:relative;border-radius:22px;padding:26px 22px 24px;
+    border:1px solid var(--line-soft);background:var(--card);box-shadow:var(--shadow);
+  }
+  .vs-card--strong{
+    border-color:transparent;
+    background:radial-gradient(120% 130% at 90% -10%, #26695A 0%, rgba(38,105,90,0) 60%),
+               linear-gradient(165deg,#1B4A3C,#14453D);
+    color:#F1EDE4;
+    box-shadow:0 18px 44px -26px rgba(20,69,61,.7);
+  }
+  .vs-title{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .vs-title .tag{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+  .vs-card--strong .vs-title .tag{color:#D9BE94}
+  .vs-title b{font-size:17px;font-weight:800;letter-spacing:-0.03em;color:var(--ink-deep)}
+  .vs-card--strong .vs-title b{color:#FBF8F1}
+  .vs-list{margin-top:18px;display:grid;gap:13px}
+  .vs-list li{display:grid;grid-template-columns:19px 1fr;gap:10px;font-size:14.5px;line-height:1.72;color:#4B5B56}
+  .vs-card--strong .vs-list li{color:rgba(242,238,229,.88)}
+  .vs-list svg{width:19px;height:19px;margin-top:3px;flex:none}
+  .vs-card--strong .vs-list svg{color:#C7A97A}
+  .vs-card--plain .vs-list svg{color:#9AA8A3}
+  .vs-foot{
+    margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);
+    font-size:13.5px;line-height:1.75;color:var(--muted);
+  }
+  .vs-card--strong .vs-foot{border-top-color:rgba(242,238,229,.2);color:rgba(242,238,229,.66)}
+  .vs-close{
+    margin-top:26px;text-align:center;font-size:clamp(15px,2.2vw,17px);font-weight:700;
+    line-height:1.7;color:var(--ink-deep);letter-spacing:-0.03em;
+  }
+  .vs-close em{font-style:normal;color:var(--brass)}
+
+  /* mentor */
+  .mentor{display:grid;gap:18px;margin-top:32px}
+  @media (min-width:900px){
+    .mentor{grid-template-columns:.86fr 1.14fr;gap:28px;margin-top:44px;align-items:start}
+  }
+  .mentor-card{
+    background:var(--card);border:1px solid var(--line-soft);border-radius:22px;
+    padding:28px 24px;box-shadow:var(--shadow);
+  }
+  .mentor-name{display:flex;align-items:center;gap:14px}
+  .avatar{
+    width:62px;height:62px;border-radius:50%;flex:none;
+    background:linear-gradient(155deg,#1F5A4C,#14453D);
+    color:#F1EDE4;display:grid;place-items:center;
+    font-size:22px;font-weight:800;letter-spacing:0;
+  }
+  .mentor-name b{display:block;font-size:21px;font-weight:800;letter-spacing:-0.03em;color:var(--ink-deep);line-height:1.3}
+  .mentor-name span{font-size:13px;color:var(--muted)}
+  .mentor-copy{margin-top:20px;font-size:15px;line-height:1.8;color:#3A4B46}
+  .mentor-stats{
+    margin-top:22px;padding-top:18px;border-top:1px solid var(--line-soft);
+    display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;
+  }
+  .mentor-stats div + div{border-left:1px solid var(--line-soft)}
+  .mentor-stats b{display:block;font-size:20px;font-weight:800;letter-spacing:-0.03em;color:var(--ink)}
+  .mentor-stats span{font-size:11.5px;color:var(--muted);line-height:1.45;display:block;margin-top:2px}
+
+  .timeline{
+    background:var(--card);border:1px solid var(--line-soft);border-radius:22px;
+    padding:10px 22px;box-shadow:var(--shadow);
+  }
+  .timeline li{
+    display:grid;grid-template-columns:64px 1fr;gap:16px;
+    padding:18px 0;border-bottom:1px solid var(--line-soft);
+  }
+  .timeline li:last-child{border-bottom:0}
+  .tl-year{
+    font-size:13px;font-weight:800;color:var(--ink);letter-spacing:0;
+    padding-top:2px;white-space:nowrap;
+  }
+  .tl-year em{display:block;font-style:normal;font-size:10.5px;font-weight:600;color:var(--brass);letter-spacing:.06em}
+  .tl-body b{display:block;font-size:15.5px;font-weight:700;color:var(--ink-deep);line-height:1.5}
+  .tl-body span{display:block;margin-top:3px;font-size:13.5px;color:var(--muted);line-height:1.7}
+
+  /* curriculum */
+  .steps{display:grid;gap:14px;margin-top:32px;counter-reset:step}
+  @media (min-width:900px){
+    .steps{grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+  }
+  .step{
+    position:relative;overflow:hidden;
+    background:var(--card);border:1px solid var(--line-soft);border-radius:22px;
+    padding:26px 22px 24px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;
+  }
+  .step-ghost{
+    position:absolute;right:14px;top:2px;
+    font-size:64px;font-weight:800;line-height:1;letter-spacing:-0.06em;
+    color:rgba(20,69,61,.055);pointer-events:none;
+  }
+  .step-label{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--brass);text-transform:uppercase;
+  }
+  .step-label i{
+    display:grid;place-items:center;width:22px;height:22px;border-radius:7px;
+    background:rgba(185,138,84,.13);color:#8B6537;font-style:normal;font-size:11px;letter-spacing:0;
+  }
+  .step h3{
+    margin-top:12px;font-size:19px;font-weight:800;letter-spacing:-0.035em;
+    color:var(--ink-deep);line-height:1.42;
+  }
+  .step-tag{
+    align-self:flex-start;
+    display:inline-block;margin-top:8px;font-size:12.5px!important;font-weight:700;color:var(--ink-soft)!important;
+    background:rgba(20,69,61,.07);border-radius:6px;padding:3px 9px;line-height:1.5;
+  }
+  .step p{margin-top:12px;font-size:14.5px;color:var(--muted);line-height:1.75}
+  .step ul{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);display:grid;gap:8px}
+  .step li{position:relative;padding-left:22px;font-size:14px;color:#37473F;line-height:1.65}
+  .step li svg{position:absolute;left:0;top:5px;width:14px;height:14px;color:var(--sage)}
+  .curric-note{
+    margin-top:16px;padding:16px 18px;border-radius:14px;
+    background:rgba(20,69,61,.05);border:1px solid var(--line-soft);
+    font-size:13.5px;color:var(--ink-soft);line-height:1.72;
+  }
+
+  /* how + faq */
+  .how-grid{display:grid;gap:26px;margin-top:32px}
+  @media (min-width:940px){
+    .how-grid{grid-template-columns:1fr 1.12fr;gap:48px;margin-top:44px;align-items:start}
+  }
+  .how-list{display:grid;gap:2px;background:var(--card);border:1px solid var(--line-soft);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+  .how-list li{
+    display:grid;grid-template-columns:88px 1fr;gap:14px;
+    padding:18px 20px;border-bottom:1px solid var(--line-soft);
+  }
+  .how-list li:last-child{border-bottom:0}
+  .how-key{
+    font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--brass);
+    padding-top:3px;text-transform:uppercase;
+  }
+  .how-val{font-size:14.5px;color:#33443E;line-height:1.7}
+  .how-val b{font-weight:700;color:var(--ink-deep)}
+  .how-val small{display:block;margin-top:2px;font-size:12.5px;color:var(--muted)}
+  .legal{
+    margin-top:14px;border-radius:16px;padding:18px 20px;
+    background:linear-gradient(180deg,rgba(20,69,61,.965),rgba(20,69,61,.92));
+    color:rgba(244,240,231,.92);font-size:13.5px;line-height:1.78;
+    display:grid;grid-template-columns:auto 1fr;gap:12px;
+  }
+  .legal svg{width:20px;height:20px;color:#C7B08A;margin-top:2px}
+  .legal b{color:#FBF8F1;font-weight:700}
+
+  .faq{border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{
+    list-style:none;cursor:pointer;
+    display:flex;align-items:flex-start;gap:14px;
+    padding:19px 2px;font-size:15.5px;font-weight:700;color:var(--ink-deep);
+    letter-spacing:-0.02em;line-height:1.6;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .q{
+    flex:none;width:22px;height:22px;border-radius:7px;margin-top:2px;
+    background:rgba(185,138,84,.14);color:#8B6537;
+    font-size:11.5px;font-weight:800;display:grid;place-items:center;
+  }
+  .faq summary .sign{
+    margin-left:auto;flex:none;width:20px;height:20px;margin-top:3px;
+    color:var(--ink-soft);transition:transform .22s ease;
+  }
+  .faq details[open] summary .sign{transform:rotate(45deg)}
+  .faq .a{padding:0 2px 20px 36px;font-size:14.5px;color:var(--muted);line-height:1.82}
+  .faq .a b{color:var(--ink-soft);font-weight:700}
+
+  /* cta */
+  .cta{
+    position:relative;overflow:hidden;color:#F2EEE5;
+    background:
+      radial-gradient(110% 120% at 12% 0%, #24604F 0%, rgba(36,96,79,0) 62%),
+      linear-gradient(160deg,#1B4332,#14453D);
+    border-radius:30px;
+    padding:44px 24px;
+    margin:0 0 56px;
+  }
+  .cta::before{
+    content:"";position:absolute;width:380px;height:380px;right:-150px;top:-210px;
+    border-radius:50%;border:1px solid rgba(255,255,255,.07);
+  }
+  .cta-inner{position:relative;z-index:1;display:grid;gap:26px}
+  @media (min-width:900px){
+    .cta{padding:64px 56px;border-radius:36px;margin-bottom:80px}
+    .cta-inner{grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  }
+  .cta h2{font-size:clamp(23px,3.6vw,33px);line-height:1.36;font-weight:800;letter-spacing:-0.035em;color:#FBF8F1}
+  .cta p{margin-top:14px;font-size:15px;color:rgba(242,238,229,.78);line-height:1.78}
+  .cta .btn-row{margin-top:24px}
+  @media (min-width:520px){.cta .btn-row .btn{flex:0 1 auto;min-width:196px}}
+  .cta-contact{
+    border:1px solid rgba(242,238,229,.2);border-radius:18px;padding:22px;
+    background:rgba(255,255,255,.05);
+  }
+  .cta-contact .lab{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--brass);text-transform:uppercase}
+  .cta-contact .contact-title{display:block;margin-top:8px;font-size:17px;font-weight:800;letter-spacing:-0.02em;color:#FBF8F1;line-height:1.45}
+  .cta-contact .addr{margin-top:6px;font-size:13.5px;color:rgba(242,238,229,.7);line-height:1.7}
+  .cta-contact .sub{margin-top:14px;padding-top:14px;border-top:1px solid rgba(242,238,229,.16);font-size:12.5px;color:rgba(242,238,229,.6);line-height:1.7}
+  .cta-contact .mail{display:inline-flex;align-items:center;gap:7px;margin-top:2px;font-size:14px;font-weight:700;color:#EBD8B2;letter-spacing:0}
+  .cta-contact .mail svg{width:15px;height:15px;flex:none;opacity:.85}
+  .cta-contact .mail span{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(235,216,178,.45);word-break:break-all}
+  .cta-contact .mail:hover span{text-decoration-color:currentColor}
+
+  /* footer */
+  .site-footer{border-top:1px solid var(--line-soft);padding:30px 0 40px;background:var(--ivory)}
+  .site-footer p{font-size:12px;color:#7C8B86;line-height:1.8}
+  .site-footer .copy{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:-0.01em}
+  .site-footer .fine{margin-top:8px;max-width:62em}
+
+  /* mobile sticky bar */
+  .mobile-bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    display:flex;gap:8px;align-items:center;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));
+    background:rgba(250,248,245,.94);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);
+  }
+  .mobile-bar .btn{flex:1;min-height:48px;padding:12px 10px;font-size:14.5px}
+  .mobile-bar .btn--outline{flex:0 0 auto;padding:12px 14px}
+  @media (min-width:880px){.mobile-bar{display:none}}
+  @media (max-width:879px){body{padding-bottom:74px}}
+
+  /* modal */
+  dialog.modal{
+    border:0;padding:0;margin:auto;width:min(460px,calc(100vw - 32px));
+    border-radius:22px;background:var(--ivory);color:var(--text);
+    box-shadow:0 30px 80px -20px rgba(10,30,26,.5);
+    max-height:88vh;overflow:auto;
+  }
+  dialog.modal::backdrop{background:rgba(9,29,24,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+  .modal-inner{padding:26px 22px 24px}
+  .modal-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+  .modal-head b{font-size:19px;font-weight:800;letter-spacing:-0.03em;color:var(--ink-deep);line-height:1.4}
+  .modal-close{
+    flex:none;width:34px;height:34px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;display:grid;place-items:center;cursor:pointer;color:var(--ink)
+  }
+  .modal-desc{margin-top:8px;font-size:13.5px;color:var(--muted);line-height:1.7}
+  .field{margin-top:16px}
+  .field label{display:block;font-size:12.5px;font-weight:700;color:var(--ink-soft);margin-bottom:6px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:12px 13px;border-radius:11px;border:1px solid var(--line);
+    background:#fff;color:var(--text);font:inherit;font-size:15px;line-height:1.6;
+    -webkit-appearance:none;appearance:none;
+  }
+  .field select{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235F6F6A' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 12px center;background-size:18px;
+    padding-right:38px;
+  }
+  .field textarea{resize:vertical;min-height:78px}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(20,69,61,.35);outline-offset:1px;border-color:transparent}
+  .modal .btn{width:100%;margin-top:18px}
+  .modal .btn--outline{margin-top:8px}
+  .form-note{margin-top:12px;font-size:12.5px;color:var(--ink-soft);line-height:1.7;min-height:1px}
+  .form-note.err{color:#A33B32}
+  .fallback-box{
+    display:block;width:100%;margin-top:12px;padding:12px 13px;border-radius:11px;
+    border:1px dashed rgba(20,69,61,.3);background:#fff;color:var(--text);
+    font:inherit;font-size:13.5px;line-height:1.65;min-height:132px;resize:vertical;
+  }
+  .fallback-box[hidden]{display:none}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="맨 위로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2EEE5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 3h6v4l3 10a3 3 0 0 1-2.8 4H8.8A3 3 0 0 1 6 17L9 7z"/>
+          <path d="M8 13h8"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <b>박정경 약사</b>
+        <span>약국 실무 · 개국 1:1 컨설팅</span>
+      </span>
+    </a>
+    <button class="header-cta" type="button" data-open-modal>
+      사전 상담
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg>
+            경단약사를 위한 패스트트랙
+          </span>
+          <h1>혼자 막막한 첫 개국,<br><span class="accent">25년 경력 선배 약사</span>의<br>현장에서 직접 손에 익히세요</h1>
+          <p class="hero-lead">
+            약국 경력이 없는 4년제 약사, 장롱면허로 복귀하는 약사, 병원·제약·공직에서 개국을 준비하는 약사를 위한
+            1:1 실무 실습과 개국 컨설팅입니다.
+          </p>
+          <p class="hero-point">
+            약국 일은 보통 <b>취업해서</b> 배웁니다. 그런데 경력이 없으면 취직부터 어렵고,
+            어렵게 들어가도 ‘배운 도의상’ 몇 년은 버텨야 하죠.
+            이 과정은 그 시간을 <b>정당한 비용</b>으로 바꿔, <b>눈치 보지 않고 질문하며
+            가장 빠르게</b> 배우는 길입니다.
+          </p>
+          <div class="chips" aria-label="대상">
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>4년제 약사 · 약국 경력 없음</span>
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>장롱면허 복귀</span>
+            <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg>병원·제약·공직 출신</span>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn--light" type="button" data-open-modal>
+              1:1 사전 상담 문의
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <a class="btn btn--ghost-light" href="#curriculum">4단계 커리큘럼 보기</a>
+          </div>
+          <div class="hero-note">
+            <span><i class="dot"></i>수원 호매실 · 실제 운영 중인 약국</span>
+            <span><i class="dot"></i>1:1 소수 진행</span>
+            <span><i class="dot"></i>일정 협의 조율</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="멘토 경력 요약">
+          <div class="hero-card-top"><span class="pulse"></span>Field practice · 1:1</div>
+          <div class="hero-num">25<small>년</small></div>
+          <p>약사 경력. 그중 12년은 경기도 시흥시에서 직접 약국을 열어 운영했습니다.</p>
+          <ul class="hero-stats">
+            <li><b>3년</b><span>중앙보훈병원 약제부</span></li>
+            <li><b>8년</b><span>서울시청 약무직 7급</span></li>
+            <li><b>12년</b><span>시흥 3층신동아약국 대표약사</span></li>
+            <li><b>2년</b><span>약국 근무약사</span></li>
+          </ul>
+          <div class="hero-card-foot">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C7B08A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            개국 전 서류부터 오픈 후 1개월까지
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY NOT JUST GET HIRED -->
+  <section class="section section--warm" id="difference">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">The difference</span>
+        <h2>취업해서 배우는 대신,<br>비용을 내고 배우는 이유</h2>
+        <p>약국 경력이 없는 약사가 현장을 익히는 가장 흔한 방법은 취업입니다. 다만 경력이 끊긴 뒤에는 그 문이 좁고, 들어가도 시간이 오래 걸립니다.</p>
+      </div>
+
+      <div class="vs-grid">
+        <article class="vs-card vs-card--plain">
+          <div class="vs-title"><span class="tag">As usual</span><b>취업해서 배우기</b></div>
+          <ul class="vs-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12h7"/></svg>
+              나이와 경력 공백 때문에, 서류에서부터 먼저 걸립니다.
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12h7"/></svg>
+              어렵게 들어가도 ‘배운 도의상’ 최소 몇 년은 버텨야 합니다.
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12h7"/></svg>
+              실수하면 눈치가 보이고, 물어볼수록 민망해집니다.
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12h7"/></svg>
+              배우는 속도는 그 약국의 손님과 상황에 달려 있습니다.
+            </li>
+          </ul>
+          <p class="vs-foot">월급은 받지만, 시간과 기회는 내 마음대로 되지 않습니다.</p>
+        </article>
+
+        <article class="vs-card vs-card--strong">
+          <div class="vs-title"><span class="tag">This course</span><b>컨설팅으로 배우기</b></div>
+          <ul class="vs-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><b style="font-weight:700">정당한 비용을 내고</b> 시작합니다. 부탁하는 자리가 아니라 배우는 자리입니다.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><b style="font-weight:700">의무 근무 기간이 없습니다.</b> 필요한 만큼만, 원하는 시점에 마무리합니다.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span><b style="font-weight:700">눈치 볼 일 없이 질문</b>하고, 실수는 모의 실습에서 먼저 해봅니다.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              <span>시흥에서 약국을 12년 운영한 멘토의 시행착오를 <b style="font-weight:700">압축해서</b>, 가장 빠른 길로 갑니다.</span>
+            </li>
+          </ul>
+          <p class="vs-foot">배우는 사람이 돈을 내는 만큼, 질문할 권리도 시간도 내 것입니다.</p>
+        </article>
+      </div>
+
+      <p class="vs-close">같은 시간을 쓰더라도, <em>혼나면서 배운 것</em>보다 <em>물어보면서 배운 것</em>이 오래 남습니다.</p>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Why this</span>
+        <h2>바쁜 문전약국에서는<br>배울 수 없는 것들</h2>
+        <p>실습에서 남는 것은 옆에서 본 처방전의 수가 아니라, 직접 물어보고 손으로 해본 횟수입니다. 그래서 이 과정은 한가한 시간대의 실제 약국을 통째로 씁니다.</p>
+      </div>
+
+      <div class="cards-3">
+        <article class="why-card">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>
+            </svg>
+          </span>
+          <h3>눈치 보지 않는<br>1:1 현장 실무</h3>
+          <p>줄 선 환자 뒤에서 포장만 하다 끝나는 실습이 아닙니다. 실수할까 봐 눈치 주는 현장도 아닙니다. 여유 있는 시간대를 골라, 청구와 조제 흐름, 상담을 질문 무제한으로 짚고 넘어갑니다.</p>
+          <ul class="why-list">
+            <li>질문 무제한 1:1 밀착</li>
+            <li>한가한 시간대 집중 실습</li>
+            <li>실제 운영 중인 약국 현장</li>
+          </ul>
+        </article>
+
+        <article class="why-card">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 4h8l1 3H7l1-3z"/><path d="M6 7h12v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V7z"/>
+              <path d="M9.5 12.5l1.8 1.8 3.4-3.6"/>
+            </svg>
+          </span>
+          <h3>서울시청 약무 행정 8년의<br>개설·실사 대비</h3>
+          <p>개설 등록 서류와 시설 기준, 현장 점검에서 실제로 확인하는 포인트를 서울시청에서 약무직 7급 공무원으로 일했던 사람의 관점으로 정리해 드립니다.</p>
+          <ul class="why-list">
+            <li>개설 등록 서류 준비</li>
+            <li>시설 기준 · 현장 점검</li>
+            <li>마약류·향정 관리대장</li>
+          </ul>
+        </article>
+
+        <article class="why-card">
+          <span class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 20V9.5L12 4l8 5.5V20"/><path d="M4 20h16"/><path d="M9.5 20v-5.5h5V20"/>
+            </svg>
+          </span>
+          <h3>시흥 3층신동아약국 12년의<br>현실적인 노하우</h3>
+          <p>교과서에 없는 것들을 전합니다. 어떤 처방이 오는 동네인지 읽는 법부터 도매·제약 거래선, 직원 채용과 노무의 기본기까지.</p>
+          <ul class="why-list">
+            <li>입지·객단가 읽기</li>
+            <li>거래처·재고 세팅</li>
+            <li>채용·노무 기본기</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENTOR -->
+  <section class="section section--warm" id="mentor">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Mentor</span>
+        <h2>가르치는 사람이 아니라,<br>같은 자리에서 일해 온 사람</h2>
+        <p>중앙보훈병원 약제부에서 시작해 서울시청 약무직 공무원으로 8년, 경기도 시흥시에서 12년은 직접 약국을 열어 운영했습니다. 개국이 어디서 막히는지 아는 사람이 옆에서 봅니다.</p>
+      </div>
+
+      <div class="mentor">
+        <article class="mentor-card">
+          <div class="mentor-name">
+            <span class="avatar" aria-hidden="true">박</span>
+            <div>
+              <b>박정경 약사</b>
+              <span>약사 · 이화여대 제약학과 졸업</span>
+            </div>
+          </div>
+          <p class="mentor-copy">
+            중앙보훈병원 약제부 3년, 서울시청 약무직 7급 공무원 8년,
+            경기도 시흥시 3층신동아약국 대표약사 12년, 그리고 약국 근무약사 2년.
+            서류를 만드는 쪽과 서류를 받아보는 쪽을 모두 겪었습니다.
+            지금은 그 경험을 개국을 앞둔 후배 약사에게 1:1로 넘기고 있습니다.
+          </p>
+          <div class="mentor-stats">
+            <div><b>25년</b><span>약사 경력</span></div>
+            <div><b>12년</b><span>대표약사</span></div>
+            <div><b>8년</b><span>약무 행정</span></div>
+          </div>
+        </article>
+
+        <ol class="timeline" aria-label="박정경 약사 약력">
+          <li>
+            <div class="tl-year">2002<em>START</em></div>
+            <div class="tl-body">
+              <b>이화여자대학교 제약학과 졸업</b>
+              <span>약사 면허 취득 · 4년제 제약학과</span>
+            </div>
+          </li>
+          <li>
+            <div class="tl-year">3년<em>HOSPITAL</em></div>
+            <div class="tl-body">
+              <b>중앙보훈병원 약제부</b>
+              <span>~2004년까지 · 병원 약무 실무 (조제·관리·감사)</span>
+            </div>
+          </li>
+          <li>
+            <div class="tl-year">8년<em>PUBLIC</em></div>
+            <div class="tl-body">
+              <b>서울시청 약무직 7급 공무원</b>
+              <span>~2011년까지 · 약국 개설·지도점검 등 약무 행정</span>
+            </div>
+          </li>
+          <li>
+            <div class="tl-year">12년<em>OWNER</em></div>
+            <div class="tl-body">
+              <b>경기도 시흥시 3층신동아약국 대표약사</b>
+              <span>~2024년까지 · 입지 선정부터 오픈, 운영·인력 관리까지</span>
+            </div>
+          </li>
+          <li>
+            <div class="tl-year">2년<em>STAFF</em></div>
+            <div class="tl-body">
+              <b>약국 근무약사</b>
+              <span>이후 현재까지 · 근무약사로 일하며 본 다른 약국의 현장</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRICULUM -->
+  <section class="section" id="curriculum">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Curriculum</span>
+        <h2>개국까지, 4단계 풀패키지</h2>
+        <p>전체를 한 번에 하지 않아도 됩니다. 지금 필요한 단계만 골라 진행하시고, 개국 일정에 맞춰 순서를 당기거나 늦출 수 있습니다.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <span class="step-ghost" aria-hidden="true">01</span>
+          <span class="step-label"><i>1</i>Step one</span>
+          <h3>약국 실무 집중</h3>
+          <span class="step-tag">오프라인 현장 실습</span>
+          <p>청구 프로그램의 실제 화면으로 입력부터 청구, 반송·삭감 대응까지 손에 익힙니다. 다빈도 처방전의 흐름을 몸으로 익히는 단계입니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>청구 프로그램 입력·청구·반송 처리</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>다빈도 처방전 조제·검수 흐름</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>일반약·건강기능식품 상담</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>재고·유효기간 관리</li>
+          </ul>
+        </article>
+
+        <article class="step">
+          <span class="step-ghost" aria-hidden="true">02</span>
+          <span class="step-label"><i>2</i>Step two</span>
+          <h3>입지 &amp; 계약 체크</h3>
+          <span class="step-tag">선배 약사 관점의 자문</span>
+          <p>직접 중개하지 않습니다. 대신 계약서에 도장을 찍기 전에 짚어야 할 것들을, 약국을 열어 본 사람의 눈으로 함께 봅니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>처방전 흐름·진료과별 객단가 분석</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>임대차·권리금 계약 전 체크리스트</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>상권 동선·경쟁 약국 확인</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>개국 시점·규모 상담</li>
+          </ul>
+        </article>
+
+        <article class="step">
+          <span class="step-ghost" aria-hidden="true">03</span>
+          <span class="step-label"><i>3</i>Step three</span>
+          <h3>개설 행정 &amp; 보건소 실사 대비</h3>
+          <span class="step-tag">행정 담당자 출신의 정리</span>
+          <p>서류에서 자주 걸리는 부분, 시설 기준을 어떻게 맞춰 두면 점검이 수월한지를 실제 사례 기준으로 준비합니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>약국 개설 등록 서류 준비</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>시설 기준·공간 배치</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>현장 점검 포인트 사전 점검</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>마약류·향정 관리대장 세팅</li>
+          </ul>
+        </article>
+
+        <article class="step">
+          <span class="step-ghost" aria-hidden="true">04</span>
+          <span class="step-label"><i>4</i>Step four</span>
+          <h3>오픈 세팅 &amp; 초기 1개월 팔로업</h3>
+          <span class="step-tag">오픈 이후까지</span>
+          <p>문을 열고 나면 진짜 시작입니다. 거래처와 직원 세팅을 마치고, 오픈 후 한 달은 전화·문자로 계속 봅니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>도매상·제약사 거래처 세팅</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>보조직원 채용·노무 기본기</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>오픈 초기 재고·동선 세팅</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>오픈 후 1개월 1:1 Q&amp;A</li>
+          </ul>
+        </article>
+      </div>
+      <p class="curric-note">단계별로 필요한 부분만 선택할 수 있습니다. 예를 들어 실무 실습과 개설 행정만 먼저 하시고, 입지 자문은 계약 시점에 따로 받으셔도 됩니다.</p>
+    </div>
+  </section>
+
+  <!-- HOW + FAQ -->
+  <section class="section section--warm" id="faq">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">How it works</span>
+        <h2>진행 방식과<br>자주 묻는 질문</h2>
+        <p>처음 문의하실 때 가장 많이 받는 질문부터 정리했습니다. 여기에 없는 내용은 상담에서 편하게 물어보세요.</p>
+      </div>
+
+      <div class="how-grid">
+        <div>
+          <ul class="how-list">
+            <li>
+              <span class="how-key">장소</span>
+              <span class="how-val"><b>경기도 수원시 호매실 일대</b> 실제 운영 중인 약국 현장<small>상세 위치는 사전 상담 시 안내드립니다.</small></span>
+            </li>
+            <li>
+              <span class="how-key">인원</span>
+              <span class="how-val"><b>1:1 진행</b><small>질문이 밀리지 않도록 한 번에 한 분만 모십니다.</small></span>
+            </li>
+            <li>
+              <span class="how-key">일정</span>
+              <span class="how-val"><b>협의 후 조율</b><small>예를 들어 주 1~3회, 2~4주 구성으로 잡고 개국 일정에 맞춰 조정합니다.</small></span>
+            </li>
+            <li>
+              <span class="how-key">방식</span>
+              <span class="how-val"><b>현장 실습 + 1:1 자문</b><small>참관과 모의 실습, 실제 화면을 쓰는 행정 실습으로 진행합니다.</small></span>
+            </li>
+          </ul>
+
+          <div class="legal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l7.5 3v6c0 4.4-3.1 7.6-7.5 9-4.4-1.4-7.5-4.6-7.5-9V6L12 3z"/><path d="M9 12.2l2 2 4-4.2"/>
+            </svg>
+            <div>
+              <b>실제 환자 조제는 약사인 멘토가 직접 합니다.</b>
+              참여자께서는 약사법과 개인정보 기준에 맞춰 <b>참관</b>과 <b>모의 처방전 실습</b>, 상담 롤플레잉 중심으로 참여하시게 됩니다. 실제 환자의 처방전과 개인정보는 실습 자료로 사용하지 않습니다.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq">
+          <details open>
+            <summary><span class="q">Q</span>취업해서 배우는 것과 뭐가 다른가요?
+              <svg class="sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <div class="a">취업은 월급을 받는 대신 <b>눈치와 의무 근무 기간</b>이 따라옵니다. 이 과정은 반대입니다. <b>정당한 비용을 내고 질문과 시간을 사는 것</b>이라, 배우는 사람 입장에서 부담이 적고 필요한 부분만 빠르게 압축해서 익힐 수 있습니다.</div>
+          </details>
+
+          <details>
+            <summary><span class="q">Q</span>약국 경력이 전혀 없어도 참여할 수 있나요?
+              <svg class="sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <div class="a">네. <b>4년제 약대를 졸업했지만 약국 현장 경험이 없거나, 병원·제약·공직에 계셨던 분</b>을 기준으로 커리큘럼을 맞춥니다. 장롱면허로 복귀하시는 분도 같은 출발선에서 시작합니다.</div>
+          </details>
+
+          <details>
+            <summary><span class="q">Q</span>실제 환자 조제를 직접 해보나요?
+              <svg class="sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <div class="a">실제 조제·투약은 약사인 멘토가 직접 수행합니다. 참여자께서는 옆에서 <b>참관</b>하고, 모의 처방전으로 청구 프로그램 입력·검수·청구를 <b>직접 실습</b>합니다. 법과 개인정보 기준을 지키는 선에서 진행하니 안심하셔도 됩니다.</div>
+          </details>
+
+          <details>
+            <summary><span class="q">Q</span>일정은 어떻게 정하나요?
+              <svg class="sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <div class="a">상담 후 서로 가능한 시간으로 조율합니다. <b>예를 들어 주 1~3회, 2~4주 구성</b>으로 잡되, 개국 일정이 급하시면 압축해서, 여유가 있으시면 나눠서 진행할 수 있습니다.</div>
+          </details>
+
+          <details>
+            <summary><span class="q">Q</span>개국 시점이 아직 멀어도 도움이 될까요?
+              <svg class="sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <div class="a">오히려 이른 편이 좋습니다. <b>입지와 계약은 되돌리기 어려운 결정</b>이라, 개설 서류와 시설 기준을 미리 알고 계약에 들어가시면 손해 볼 일이 줄어듭니다.</div>
+          </details>
+
+          <details>
+            <summary><span class="q">Q</span>비용은 어떻게 되나요?
+              <svg class="sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <div class="a">실습 범위와 자문 단계에 따라 달라집니다. 상담에서 지금 상황에 <b>필요한 단계만 정리해</b> 안내드리고, 단계별로 선택하실 수 있습니다.</div>
+          </details>
+
+          <details>
+            <summary><span class="q">Q</span>준비물이나 자격 조건이 있나요?
+              <svg class="sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <div class="a">약사 면허가 있으면 참여하실 수 있습니다. 별도 준비물은 없고, 개국을 앞두고 계시다면 <b>후보지 정보</b>를 가져오시면 상담이 훨씬 구체적으로 진행됩니다.</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap" id="contact">
+    <div class="cta">
+      <div class="cta-inner">
+        <div>
+          <span class="eyebrow">Consultation</span>
+          <h2>첫 개국,<br>혼자 결정하지 마세요</h2>
+          <p>지금 상황(경력·개국 시점·지역)을 간단히 알려주시면, 필요한 단계와 일정을 정리해 답변드립니다. 부담 없이 문의 주세요.</p>
+          <div class="btn-row">
+            <button class="btn btn--light" type="button" data-open-modal>
+              1:1 사전 상담 문의
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <a class="btn btn--ghost-light" href="#curriculum">4단계 커리큘럼 보기</a>
+          </div>
+        </div>
+        <div class="cta-contact">
+          <span class="lab">Contact</span>
+          <b class="contact-title">사전 상담 신청 후 개별 안내</b>
+          <p class="addr">경기도 수원시 호매실 일대<br>실제 운영 중인 약국에서 진행합니다.</p>
+          <a class="mail" href="mailto:kkyung54@naver.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>
+            <span>kkyung54@naver.com</span>
+          </a>
+          <p class="sub">아래 ‘1:1 사전 상담 문의’ 버튼으로 문의 내용을 작성해 주세요.<br>이메일로 바로 보내셔도 됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="copy">박정경 약사 · 약국 실무 &amp; 개국 1:1 컨설팅</p>
+    <p class="fine">본 과정은 약국 실무와 개설에 관한 교육·자문이며, 개국 여부나 매출 등을 보장하지 않습니다. 실제 조제·투약은 약사인 멘토가 직접 수행하고, 참여자는 참관과 모의 실습 중심으로 참여합니다. 상세 주소와 연락 방법은 사전 상담을 신청하신 분께 개별 안내드립니다.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="group" aria-label="상담 바로가기">
+  <button class="btn btn--primary" type="button" data-open-modal>1:1 사전 상담 문의</button>
+  <a class="btn btn--outline" href="#curriculum" aria-label="4단계 커리큘럼 보기">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+    커리큘럼
+  </a>
+</div>
+
+<dialog class="modal" id="contactModal" aria-labelledby="contactTitle">
+  <div class="modal-inner">
+    <div class="modal-head">
+      <b id="contactTitle">1:1 사전 상담 문의</b>
+      <button class="modal-close" type="button" data-close-modal aria-label="닫기">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="modal-desc">아래 내용을 적고 버튼을 누르면 문의 내용이 한 번에 정리됩니다. 복사해서 보내시거나, ‘이메일로 바로 보내기’로 메일 앱에서 그대로 보내실 수 있습니다.</p>
+
+    <form id="inquiryForm" novalidate>
+      <div class="field">
+        <label for="f-name">성함</label>
+        <input id="f-name" name="name" type="text" placeholder="예) 김약사" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-contact">연락받으실 곳</label>
+        <input id="f-contact" name="contact" type="text" placeholder="전화번호·이메일·오픈채팅 아이디 등" autocomplete="off" required>
+      </div>
+      <div class="field">
+        <label for="f-state">현재 상황</label>
+        <select id="f-state" name="state">
+          <option>약국 경력 없음 (4년제 약사)</option>
+          <option>장롱면허 · 경력단절 복귀</option>
+          <option>병원 · 제약 · 공직 재직 중</option>
+          <option>개국 준비 중</option>
+          <option>기타</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-msg">궁금한 점 <span style="font-weight:500;color:#8A9792">(선택)</span></label>
+        <textarea id="f-msg" name="message" placeholder="예) 내년 봄 개국 예정이고, 입지 자문과 실무 실습을 함께 받고 싶습니다."></textarea>
+      </div>
+
+      <button class="btn btn--primary" type="submit">문의 내용 정리 &amp; 복사하기</button>
+      <button class="btn btn--outline" type="button" id="emailSend">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>
+        이메일로 바로 보내기
+      </button>
+      <textarea id="copyFallback" class="fallback-box" readonly hidden aria-label="복사할 문의 내용"></textarea>
+      <p class="form-note" id="formNote" role="status" aria-live="polite">성함과 연락처를 적고, 복사해서 보내시거나 ‘이메일로 바로 보내기’를 눌러 주세요.</p>
+    </form>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var dialog = document.getElementById('contactModal');
+  var form = document.getElementById('inquiryForm');
+  var note = document.getElementById('formNote');
+  var fallbackBox = document.getElementById('copyFallback');
+
+  function setNote(text, isErr) {
+    note.textContent = text;
+    note.className = 'form-note' + (isErr ? ' err' : '');
+  }
+
+  document.querySelectorAll('[data-open-modal]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (typeof dialog.showModal === 'function') dialog.showModal();
+      else dialog.setAttribute('open', '');
+      var first = document.getElementById('f-name');
+      if (first) setTimeout(function () { first.focus(); }, 60);
+    });
+  });
+
+  document.querySelectorAll('[data-close-modal]').forEach(function (btn) {
+    btn.addEventListener('click', function () { dialog.close(); });
+  });
+
+  dialog.addEventListener('click', function (e) {
+    if (e.target === dialog) dialog.close();
+  });
+
+  function readFields() {
+    return {
+      name: (document.getElementById('f-name').value || '').trim(),
+      contact: (document.getElementById('f-contact').value || '').trim(),
+      state: document.getElementById('f-state').value,
+      msg: (document.getElementById('f-msg').value || '').trim()
+    };
+  }
+
+  function validateFields() {
+    var f = readFields();
+    if (!f.name) { setNote('성함을 입력해 주세요.', true); document.getElementById('f-name').focus(); return false; }
+    if (!f.contact) {
+      setNote('연락받으실 곳을 적어 주세요. 전화번호·이메일·오픈채팅 아이디 모두 괜찮습니다.', true);
+      document.getElementById('f-contact').focus();
+      return false;
+    }
+    return true;
+  }
+
+  function buildBody() {
+    var f = readFields();
+    var lines = [
+      '[약국 실무·개국 1:1 컨설팅 사전 상담 문의]',
+      '성함: ' + f.name,
+      '연락받으실 곳: ' + f.contact,
+      '현재 상황: ' + f.state
+    ];
+    if (f.msg) lines.push('궁금한 점: ' + f.msg);
+    lines.push('', '위 내용으로 상담 일정과 비용을 안내받고 싶습니다.');
+    return lines.join('\n');
+  }
+
+  var emailButton = document.getElementById('emailSend');
+  if (emailButton) {
+    emailButton.addEventListener('click', function () {
+      if (!validateFields()) return;
+      var subject = '약국 실무·개국 1:1 컨설팅 사전 상담 문의 - ' + readFields().name;
+      var body = buildBody().replace(/\n/g, '\r\n');
+      var href = 'mailto:kkyung54@naver.com'
+        + '?subject=' + encodeURIComponent(subject)
+        + '&body=' + encodeURIComponent(body);
+      setNote('메일 앱이 열리면 내용을 확인하고 그대로 보내 주세요. 열리지 않으면 kkyung54@naver.com 으로 보내주시면 됩니다.');
+      window.location.href = href;
+    });
+  }
+
+  function showFallback(text) {
+    if (!fallbackBox) return;
+    fallbackBox.value = text;
+    fallbackBox.hidden = false;
+    fallbackBox.focus();
+    fallbackBox.select();
+  }
+
+  function copyText(text, done) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
+  function fallbackCopy(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    if (ok) done(true);
+    else { showFallback(text); done(false); }
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validateFields()) return;
+    if (fallbackBox) { fallbackBox.hidden = true; fallbackBox.value = ''; }
+    copyText(buildBody(), function (ok) {
+      if (ok) {
+        setNote('문의 내용을 복사했습니다. 오픈채팅·문자·메일 창을 열어 그대로 붙여넣어 보내주세요.');
+      } else {
+        setNote('자동 복사가 되지 않았습니다. 아래 정리된 내용을 길게 눌러 직접 복사해 주세요.', true);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
